@@ -1,0 +1,7 @@
+{
+  "name": "Krishi Sakhi: AI Farming Assistant",
+  "description": "An AI-powered personal farming assistant for Kerala's smallholder farmers, providing personalized advice, activity tracking, and a community platform in both English and Malayalam.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
